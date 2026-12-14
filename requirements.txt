@@ -10,7 +10,7 @@ charset-normalizer==2.0.12
 chess==2.0.0
 cssselect2==0.10.1
 frozenlist==1.8.0
-google-api-core==2.46.0
+google-api-core==2.46.1
 google-api-python-client==2.204.1 
 google-auth==2.63.5
 google-auth-httplib2==0.4.4      

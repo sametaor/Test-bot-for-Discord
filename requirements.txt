@@ -30,7 +30,7 @@ numpy==2.5.5
 Pillow==13.0.0
 praw==8.0.3
 prawcore==4.0.0
-protobuf==7.37.0
+protobuf==7.37.1
 prsaw==0.4.0
 pyasn1==0.6.5
 pyasn1-modules==0.4.2

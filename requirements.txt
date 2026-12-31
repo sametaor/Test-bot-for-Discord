@@ -51,8 +51,8 @@ update-checker==1.0.1
 urbandictionary==1.1
 uritemplate==4.1.1
 urllib3==1.26.15
-wavelink==3.5.2
-wavelink==3.5.2
+wavelink==3.5.3
+wavelink==3.5.3
 webencodings==0.6.1
 websocket-client==1.9.2
 wikipedia==1.4.0
